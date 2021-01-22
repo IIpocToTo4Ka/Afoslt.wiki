@@ -40,6 +40,7 @@ Default keys:
 + `"controllersKeyword"` - Keyword for Controllers. _DEFAULT VALUE: _ `"Controller"`
 + `"actionsKeyword"` - Keyword for Actions. _DEFAULT VALUE: _ `"Action"`
 + `"build"` - Defines work mode that application will use. _DEFAULT VALUE: _ `BUILD_DEBUG`
++ `"startupSession"` - Defines that session_start() will be called or not.
 
 If default key is not defined in manifest file, application will use default value for that key.
 
