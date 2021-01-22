@@ -96,12 +96,12 @@ Add for field [`$arguments`](#arguments).
 
 Adds new arguments with key `$key` and value `$value`.
 
-## SetRouter([`Router`](routerclasslink) $router): `void`
+## SetRouter([`Router`](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Router) $router): `void`
 > **Modifiers**: `protected` `final`
 
 Setter for field [`$router`](#router).
 
-## GetRouter(): [`Router`](routerclasslink)
+## GetRouter(): [`Router`](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Router)
 > **Modifiers**: `protected` `final`
 
 Getter for field [`$router`](#router).
@@ -146,7 +146,7 @@ Then constructor will call instance's methods in order:
 + `OnReady()`
 + `Main()`
 
-After loading application manifest and before calling method `OnReady()` application will create instance of `Router` for reading avaible routes and client's request.
+After loading application manifest and before calling method `OnReady()` application will create instance of `[Router](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Router)` for reading avaible routes and client's request.
 
 ## LoadManifest (): `void`
 > **Modifiers**: `private`
