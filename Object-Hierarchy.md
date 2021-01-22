@@ -1,6 +1,6 @@
 # Afoslt Object Hierarchy
 
-> [Application](Class:-Application)
+> [Application](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Application)
 
 > [Controller](controllerClassLink)
 
