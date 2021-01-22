@@ -20,4 +20,4 @@ Check out links below to know everything you need about Afoslt:
 
 [First application](fatutlink)
 
-[Object Hierarchy](objlink)
+[Object Hierarchy](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Object-Hierarchy)
