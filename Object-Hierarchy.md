@@ -1,6 +1,6 @@
 # Afoslt Object Hierarchy
 
-> [Application](applicaitonClassLink)
+> [Application](Class:-Application)
 
 > [Controller](controllerClassLink)
 
