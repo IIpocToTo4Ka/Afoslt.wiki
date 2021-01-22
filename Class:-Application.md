@@ -60,7 +60,7 @@ This priority list means that arguments with same keys will replace one another.
 ## $router
 > **Modifiers**: `private`
 
-Instance of class [Router](https://github.com/IIpocToTo4Ka/Afoslt/wiki/) for instance of [Application](https://github.com/IIpocToTo4Ka/Afoslt/wiki/).
+Instance of class [Router](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Router) for instance of [Application](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Application).
 
 ## $configuration
 > **Modifiers**: `static` `private`
