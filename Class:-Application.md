@@ -146,7 +146,7 @@ Then constructor will call instance's methods in order:
 + `OnReady()`
 + `Main()`
 
-After loading application manifest and before calling method `OnReady()` application will create instance of `[Router](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Router)` for reading avaible routes and client's request.
+After loading application manifest and before calling method `OnReady()` application will create instance of [`Router`](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Router) for reading avaible routes and client's request.
 
 ## LoadManifest (): `void`
 > **Modifiers**: `private`
