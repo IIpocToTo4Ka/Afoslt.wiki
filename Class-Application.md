@@ -14,13 +14,14 @@ Response code: everything is cool.
 * `RESPONSE_ERROR_NO_MANIFEST`: `-1`         
 
 Error code: application could not find manifest file.
-* `RESPONSE_ERROR_NO_MATCH_ROUTE`: `-2`      
+* `RESPONSE_ERROR_NO_MATCH_ROUTE`: `404`      
 
 Error code: application could not find routes matching with client's request.
-* `RESPONSE_ERROR_NO_MATCH_ROUTE`: `-3`      
+* `RESPONSE_ERROR_NO_MATCH_ROUTE`: `-2`      
 
 Error code: application could not find requested controller class.
-* `RESPONSE_ERROR_ACTION_DOEST_EXISTS`: `-4` 
+
+* `RESPONSE_ERROR_ACTION_DOEST_EXISTS`: `-3`      
 
 Error code: requested controller does not have requested action.
 
@@ -73,17 +74,17 @@ Associative array for storing values from configurations files.
 
 Client's request to application. By default it's equals to `$_SERVER_["REQUEST_URI"]`.
 
+## $layoutName 
+> **Modifiers**: `static` `private`
+
+Name of layout's file that will be used for view render.
+
 # Properties
 
 ## SetManifest (`array` $manifest): `void`
 > **Modifiers**: `static` `protected` `final`
 
 Setter for field [`$manifest`](#manifest).
-
-## GetManifest (): `array`
-> **Modifiers**: `static` `protected` `final`
-
-Getter for field [`$manifest`](#manifest).
 
 ## GetArguments (): `array`
 > **Modifiers**: `static` `public` `final`
@@ -128,6 +129,16 @@ Setter for field [`$requestURI`](#requesturi).
 > **Modifiers**: `static` `public` `final`
 
 Getter for field [`$requestURI`](#requesturi).
+
+## SetLayout(`?string` $layoutName):
+> **Modifiers**: `static` `protected` `final`
+
+Setter for field [`$layoutName`](#layoutname).
+
+## GetLayout(): `string`
+> **Modifiers**: `static` `public` `final`
+
+Getter for field [`$layoutName`](#layoutname).
 
 # Methods
 
@@ -174,6 +185,15 @@ Returns `true` if configuration from file loaded successfully.
 > **Modifiers**: `protected`
 
 Application errors handler.
+
+## OnReady(`mixed` $result): `void`
+> **Modifiers**: `protected`
+
+This method will get result of controller's action method and show it to the client.
+
+If action returns instance of View, this method will echo layout and view.
+
+If action return array, application will encode it as JSON and return to the client.
 
 ## OnReady(): `void`
 > **Modifiers**: `protected`
