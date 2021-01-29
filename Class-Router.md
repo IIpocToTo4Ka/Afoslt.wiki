@@ -3,6 +3,8 @@
 
 > **Parent**: `-`
 
+> **Modifiers**: `final`
+
 
 ***
 
@@ -23,10 +25,15 @@ Name of controller that this router requesting.
 
 Name of controller's action that this router requesting.
 
+## $layoutName
+> **Modifiers**: `private`
+
+Name of controller's action that this router requesting.
+
 # Properties
 
 ## GetRoutes (): `array`
-> **Modifiers**: `public`
+> **Modifiers**: `public` `final`
 
 Getter for [`$routes`](#routes).
 
@@ -38,12 +45,22 @@ Add for [`$routes`](#routes).
 Adds new route to routes array, where $route is key and $routeParams is associative array with default keys `controller` & `action`.
 
 ## GetControllerName (): `string`
-> **Modifiers**: `public`
+> **Modifiers**: `public` `final`
 
 Getter for [`$controllerName`](#controllername).
 
 ## GetActionName (): `string`
-> **Modifiers**: `public`
+> **Modifiers**: `public` `final`
+
+Getter for [`$actionName`](#actionname).
+
+## SetLayoutName (`?string` $actionName): `void`
+> **Modifiers**: `private`
+
+Setter for [`$actionName`](#actionname).
+
+## GetLayoutName  (): `?string`
+> **Modifiers**: `public` `final`
 
 Getter for [`$actionName`](#actionname).
 
