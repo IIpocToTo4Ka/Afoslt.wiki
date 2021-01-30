@@ -5,6 +5,8 @@
 
 > **Modifiers**: `abstract`
 
+Base class for all controllers in application.
+
 ***
 
 # Methods

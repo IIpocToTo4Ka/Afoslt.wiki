@@ -5,6 +5,8 @@
 
 > **Modifiers**: `abstract`
 
+Layout for websites based on MVC pattern powered by Afoslt core.
+
 ***
 
 # Methods

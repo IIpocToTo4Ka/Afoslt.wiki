@@ -5,6 +5,7 @@
 
 > **Modifiers**: `final`
 
+Afoslt router. Router can read client's request and search matching route in application's routes array.
 
 ***
 

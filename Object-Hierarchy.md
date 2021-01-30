@@ -9,3 +9,5 @@
 > [Layout](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class-Layout)
 
 > [View](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class-View)
+
+> [Model](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class-Model)

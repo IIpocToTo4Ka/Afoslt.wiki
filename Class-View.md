@@ -3,6 +3,10 @@
 
 > **Parent**: `-`
 
+> **Modifiers**: `-`
+
+View for websites based on MVC pattern powered by Afoslt core.
+
 ***
 
 # Fields

@@ -3,6 +3,9 @@
 
 > **Parent**: `-`
 
+> **Modifiers**: `-`
+
+Afoslt framework application class.
 
 ***
 
