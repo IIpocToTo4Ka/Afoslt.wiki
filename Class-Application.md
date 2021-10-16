@@ -65,7 +65,7 @@ This priority list means that arguments with same keys will replace one another.
 ## $router
 > **Modifiers**: `private`
 
-Instance of class [Router](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Router) for instance of [Application](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Application).
+Instance of class [Router](https://github.com/Airashe/Afoslt/wiki/Class:-Router) for instance of [Application](https://github.com/Airashe/Afoslt/wiki/Class:-Application).
 
 ## $configuration
 > **Modifiers**: `static` `private`
@@ -101,12 +101,12 @@ Add for field [`$arguments`](#arguments).
 
 Adds new arguments with key `$key` and value `$value`.
 
-## SetRouter([`Router`](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Router) $router): `void`
+## SetRouter([`Router`](https://github.com/Airashe/Afoslt/wiki/Class:-Router) $router): `void`
 > **Modifiers**: `protected` `final`
 
 Setter for field [`$router`](#router).
 
-## GetRouter(): [`Router`](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Router)
+## GetRouter(): [`Router`](https://github.com/Airashe/Afoslt/wiki/Class:-Router)
 > **Modifiers**: `protected` `final`
 
 Getter for field [`$router`](#router).
@@ -161,7 +161,7 @@ Then constructor will call instance's methods in order:
 + `OnReady()`
 + `Main()`
 
-After loading application manifest and before calling method `OnReady()` application will create instance of [`Router`](https://github.com/IIpocToTo4Ka/Afoslt/wiki/Class:-Router) for reading avaible routes and client's request.
+After loading application manifest and before calling method `OnReady()` application will create instance of [`Router`](https://github.com/Airashe/Afoslt/wiki/Class:-Router) for reading avaible routes and client's request.
 
 ## LoadManifest (): `void`
 > **Modifiers**: `private`
